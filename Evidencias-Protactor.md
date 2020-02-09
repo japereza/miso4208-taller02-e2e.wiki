@@ -11,7 +11,7 @@ Sin embargo al ejecutar el comando ´´´ng e2e´´´ nos sale un error por poli
 Se investiga y se hace la configuracion para solventar el impase de la politica de seguridad.
 Una vez volvemos a ejecutar ```ng e2e``` nos sale un problema por tener una versión desactualizada de Chrome.
  
-![](https://raw.github.com/japereza/miso4208-taller02-e2e/master/protactor/evidencias/02-ng_e2e_error_chrome)
+![](https://raw.github.com/japereza/miso4208-taller02-e2e/master/protactor/evidencias/02-ng_e2e_error_chrome.JPG)
 
 Por lo cual procedemos obtener la ultima versión de Chrome
  
