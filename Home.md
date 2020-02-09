@@ -10,3 +10,17 @@ Repo que contiene las evidencias del taller 2 End2End Testing desarrollado por:
 - [x] Juan Sebastian Sosa
     - Estudiante MISIS - 201425255
     - js.sosa10@uniandes.edu.co
+
+# EVIDENCIAS
+
+## 1. Cypress
+
+Ruta hacia el script final: [simple_spec.js](https://github.com/japereza/miso4208-taller02-e2e/blob/master/cypress/cypress/integration/simple_spec.js)
+
+## 2. Protactor
+
+Ruta hacia las evitencias de instalacion y ejecucion
+
+##  5. Tabla resumen
+
+Ruta hacia la [Tabla de resumen](https://github.com/japereza/miso4208-taller02-e2e/wiki/Tabla-de-resumen)
