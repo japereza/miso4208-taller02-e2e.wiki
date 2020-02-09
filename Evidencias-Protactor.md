@@ -1,6 +1,6 @@
 ![](https://raw.github.com/japereza/miso4208-taller02-e2e/master/src/common/images/logo-uniandes.png)
 
-# Instalación
+# Instalación y ejecución
 
 Se realiza el procedimiento de clonado del proyecto y se procede a hacer el ```npm install```.
 
