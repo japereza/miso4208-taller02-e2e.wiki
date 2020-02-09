@@ -21,7 +21,7 @@ Finalmente logramos ejecutar '''ng e2e''' con exito y las pruebas son ejecutadas
  
 ![](https://raw.github.com/japereza/miso4208-taller02-e2e/master/protactor/evidencias/04-nge2e_exito.JPG)
 
-Se alcanza a hacer una toma de protactor corriendo el spript de pruebas XXX mientras controla el Chrome para este fin
+Se alcanza a hacer una toma de protactor corriendo el spript de pruebas [app.e2e-spec.ts](https://github.com/japereza/miso4208-taller02-e2e/blob/master/protactor/e2e/src/app.e2e-spec.ts) mientras controla el Chrome para este fin
  
 ![](https://raw.github.com/japereza/miso4208-taller02-e2e/master/protactor/evidencias/05-protactor_corriendo.jpg)
 
