@@ -4,7 +4,7 @@
 
 Se realiza el procedimiento de clonado del proyecto y se procede a hacer el ```npm install```.
 
-Sin embargo al ejecutar el comando ´´´ng e2e´´´ nos sale un error por politica de seguridad en Windows:
+Sin embargo al ejecutar el comando ```ng e2e``` nos sale un error por politica de seguridad en Windows:
 
 ![](https://raw.github.com/japereza/miso4208-taller02-e2e/master/protactor/evidencias/01-instalacion.JPG)
 
@@ -17,7 +17,7 @@ Por lo cual procedemos obtener la ultima versión de Chrome:
  
 ![](https://raw.github.com/japereza/miso4208-taller02-e2e/master/protactor/evidencias/03-chrome_actualizando.JPG)
 
-Finalmente logramos ejecutar '''ng e2e''' con éxito y las pruebas son ejecutadas en 23 segundos:
+Finalmente logramos ejecutar ```ng e2e``` con éxito y las pruebas son ejecutadas en 23 segundos:
  
 ![](https://raw.github.com/japereza/miso4208-taller02-e2e/master/protactor/evidencias/04-nge2e_exito.JPG)
 
