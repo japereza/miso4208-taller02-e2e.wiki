@@ -40,3 +40,6 @@ https://github.com/puppeteer/puppeteer/blob/v2.1.0/docs/api.md
 * class: Coverage
 * class: TimeoutError
 
+Las clases mas representativas y sus jerarquías pueden describirse mejor en el grafo hallado en la documentación
+
+![](https://user-images.githubusercontent.com/746130/40333229-5df5480c-5d0c-11e8-83cb-c3e371de7374.png)
