@@ -2,10 +2,16 @@
 
 # Descripción
 
-Puppeteer es una libreria que provee un API para controlar Chrome (Chromium) a traves del protocolo de "DevTools".
+Puppeteer es una librería que provee un API para controlar Chrome (Chromium) a traves del protocolo de "DevTools".
 Este ejecuta pruebas de tipo "headless" por defecto pero puede ser configurado para ejecutar de manera completa.
 
 # Reconocimiento de la herramienta
+
+La instalación y ejecución de la herramienta es sencilla:
+
+1. Crear la carpeta donde alojaremos Puppeteer y los "specs" de pruebas ```<nombre_script>.js```
+2. Ejecutaremos la instrucción para bajar Puppeter ```npm i puppeteer```
+3. Para ejecutar nuestro spec solo debemos correr la instruccion ```node <nombre_script>.js```
 
 Revisando la documentación de Puppeteer, existen distintas versiones las cuales son dependientes a la versión de Chromium.
 En nuestro caso queremos usar la ultima versión de Chromium (80.0.3987.0) por lo que la versión de Puppeteer sera la 2.1.0.
