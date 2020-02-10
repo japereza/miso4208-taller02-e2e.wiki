@@ -7,6 +7,7 @@
 | Locators para <br>AngularJS         | No                                 | Sí                           | No                       | No |
 | Integración con <br>Test frameworks | No, interno <br>(sintaxis jasmine) | Jasmine, Mocha, <br>Cucumber | Principalmente <br>todos | Principalmente <br>todos |
 | Sistemas operativos                 | Mac, Linux                         | Mac, Linux, <br>Windows      | Mac, Linux, <br>Windows  | Mac, Linux, <br>Windows  |
-| Grabación de pruebas                | Sí                                 | No                           | No                       | **Su Turno JSSOSA** |
-| Selenium backend                    | No                                 | Sí                           | No                       | **Su Turno JSSOSA** |
-| Time-traveling                      | Sí                                 | No                           | No                       | **Su Turno JSSOSA** |
+| Grabación de pruebas                | Sí                                 | No                           | No                       | No |
+| Selenium backend                    | No                                 | Sí                           | No                       | No |
+| Time-traveling                      | Sí                                 | No                           | No                       | No |
+| Supported Browsers                      | Chrome, Chromium, Edge, Firefox(beta support)                             | Chrome, Chromium, Edge, Firefox, Safari                          | Chrome, Chromium, Edge                       | Chrome, Chromium, Edge, Firefox, Safari  |
