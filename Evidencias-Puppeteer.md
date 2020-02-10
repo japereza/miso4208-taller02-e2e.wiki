@@ -1,5 +1,42 @@
 ![](https://raw.github.com/japereza/miso4208-taller02-e2e/master/src/common/images/logo-uniandes.png)
 
 # Descripción
+
 Puppeteer es una libreria que provee un API para controlar Chrome (Chromium) a traves del protocolo de "DevTools".
 Este ejecuta pruebas de tipo "headless" por defecto pero puede ser configurado para ejecutar de manera completa.
+
+# Reconocimiento de la herramienta
+
+Revisando la documentación de Puppeteer, existen distintas versiones las cuales son dependientes a la versión de Chromium.
+En nuestro caso queremos usar la ultima versión de Chromium (80.0.3987.0) por lo que la versión de Puppeteer sera la 2.1.0.
+
+En este enlace podemos ver todas las clases disponibles para la versión 2.1.0
+
+https://github.com/puppeteer/puppeteer/blob/v2.1.0/docs/api.md
+
+* class: Puppeteer
+* class: BrowserFetcher
+* class: Browser
+* class: BrowserContext
+* class: Page
+* class: Worker
+* class: Accessibility
+* class: Keyboard
+* class: Mouse
+* class: Touchscreen
+* class: Tracing
+* class: FileChooser
+* class: Dialog
+* class: ConsoleMessage
+* class: Frame
+* class: ExecutionContext
+* class: JSHandle
+* class: ElementHandle
+* class: Request
+* class: Response
+* class: SecurityDetails
+* class: Target
+* class: CDPSession
+* class: Coverage
+* class: TimeoutError
+
